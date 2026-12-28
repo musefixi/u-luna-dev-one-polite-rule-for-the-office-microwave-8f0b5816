@@ -1,9 +1,10 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// Polite, but firm: fish, explosions, and the 00:01 are all covered.
-const line = "Kindly: no fish funerals, cover anything that might explode, and clear your 00:01 — we share a microwave, not a crime scene.";
+// The rule, sharpened: smell, splatter, and the forgotten second.
+const line = "Please: no fish, cover anything explosive, and clear your 00:01 — it's a shared microwave, not a crime scene.";
 
+// Entry goes to the output directory when provided, and to stdout regardless.
 const outDir = process.env.MAKEFUN_OUTPUT_DIR;
 if (outDir) {
   mkdirSync(outDir, { recursive: true });
